@@ -1,0 +1,230 @@
+/* ==================== VARIABLES ==================== */
+:root {
+  --color-dark: #121212;
+  --color-cream: #faf5f0;
+  --color-pink: #ff4b72;
+  --color-pink-light: #ffccd5;
+  --color-maroon: #7a1f3d;
+  --color-white: #ffffff;
+  
+  --font-pixel: 'Press Start 2P', cursive;
+  --font-cursive: 'Dancing Script', cursive;
+  --font-serif: 'Merriweather', serif;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+/* ==================== RESETS GENERALES ==================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font-sans); background-color: var(--color-cream); color: #333; overflow-x: hidden; }
+.hidden { display: none !important; }
+
+/* ==================== BOTONES ==================== */
+.btn {
+  font-family: var(--font-pixel);
+  background-color: var(--color-pink);
+  color: var(--color-white);
+  border: none;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #b32a4a;
+  transition: all 0.2s;
+}
+.btn:active { transform: translateY(6px); box-shadow: 0 0 0 #b32a4a; }
+
+.btn--giant {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  font-size: 1.5rem;
+  padding: 20px 50px;
+  border-radius: 50px;
+  margin-top: 30px;
+  background-color: var(--color-maroon);
+  box-shadow: 0 8px 0 #4a1224;
+  text-transform: uppercase;
+}
+.btn--giant:active { box-shadow: 0 0 0 #4a1224; transform: translateY(8px); }
+
+/* ==================== PANTALLA DE INICIO ==================== */
+.welcome-screen {
+  background-color: var(--color-dark);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+.welcome-screen__content { display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.welcome-screen__title {
+  color: var(--color-white);
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  line-height: 1.8;
+  text-shadow: 3px 3px 0 var(--color-pink);
+}
+
+/* Rompecabezas Corazón CSS */
+.puzzle-heart {
+  width: 250px;
+  height: 250px;
+  position: relative;
+  /* Clip-path en forma de corazón */
+  clip-path: path("M125 40C98.8 6.4 51.5 -5 18 19.8C-15.5 44.6 -20 92.5 4.5 122.5L118.5 240.2C122 243.8 128 243.8 131.5 240.2L245.5 122.5C270 92.5 265.5 44.6 232 19.8C198.5 -5 151.2 6.4 125 40Z");
+  background: var(--color-maroon);
+}
+
+.puzzle-piece { position: absolute; overflow: hidden; }
+.puzzle-piece img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Cortes del rompecabezas */
+.puzzle-piece--1 {
+  top: 0; left: 0; width: 60%; height: 60%;
+  clip-path: polygon(0 0, 100% 0, 100% 65%, 85% 65%, 85% 100%, 0 100%);
+}
+.puzzle-piece--2 {
+  top: 0; right: 0; width: 55%; height: 60%;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 25% 100%, 25% 65%, 0 65%);
+}
+.puzzle-piece--3 {
+  bottom: 0; left: 0; width: 100%; height: 50%;
+  clip-path: polygon(0 20%, 45% 20%, 45% 0, 60% 0, 60% 20%, 100% 20%, 100% 100%, 0 100%);
+}
+
+.welcome-screen__message {
+  background-color: var(--color-white);
+  padding: 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  max-width: 90%;
+  box-shadow: 0 4px 20px rgba(255,107,139,0.3);
+  color: var(--color-maroon);
+  line-height: 1.6;
+}
+
+/* ==================== PANTALLA PRINCIPAL & NAV ==================== */
+.main-screen { min-height: 100vh; }
+
+.nav-tabs {
+  position: sticky; top: 0;
+  background-color: var(--color-maroon);
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.nav-tabs__list { display: flex; list-style: none; justify-content: center; max-width: 1200px; margin: 0 auto;}
+.nav-tabs__item {
+  color: var(--color-white); padding: 18px 10px; font-size: 0.8rem; font-weight: 700;
+  cursor: pointer; text-transform: uppercase; transition: background 0.3s;
+  flex: 1; text-align: center;
+}
+@media (min-width: 768px) { .nav-tabs__item { font-size: 1.1rem; padding: 20px; } }
+
+.nav-tabs__item.active { background-color: var(--color-pink); }
+.nav-tabs__item:hover { background-color: #9c2a50; }
+
+.main-screen__container { padding: 40px 20px; max-width: 1000px; margin: 0 auto; }
+
+/* ==================== PESTAÑAS CONTENIDO ==================== */
+.tab-content__title {
+  font-family: var(--font-serif); color: var(--color-maroon);
+  text-align: center; font-size: 2rem; margin-bottom: 25px;
+}
+.tab-content__subtitle {
+  text-align: center; color: #666; font-weight: 700;
+  letter-spacing: 2px; margin-bottom: 30px; margin-top: -15px;
+}
+
+/* PESTAÑA A: MENSAJES */
+.messages { display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .messages { grid-template-columns: repeat(3, 1fr); } }
+
+.card {
+  padding: 30px; border-radius: 15px; font-family: var(--font-serif);
+  font-size: 1.1rem; line-height: 1.8; text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-5px); }
+.card--white { background-color: var(--color-white); color: var(--color-maroon); }
+.card--maroon { background-color: var(--color-maroon); color: var(--color-white); }
+
+/* PESTAÑA B: RAZONES (Imágenes Atrás) */
+.reasons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+.flip-card { background-color: transparent; width: 100%; aspect-ratio: 3/4; perspective: 1000px; cursor: pointer; }
+.flip-card__inner { position: relative; width: 100%; height: 100%; transition: transform 0.6s; transform-style: preserve-3d; }
+.flip-card.is-flipped .flip-card__inner { transform: rotateY(180deg); }
+
+.flip-card__front, .flip-card__back {
+  position: absolute; width: 100%; height: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden;
+  border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); overflow: hidden;
+}
+
+.flip-card__front {
+  background-color: var(--color-pink-light); color: var(--color-maroon);
+  display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; text-align: center;
+}
+.flip-card__number { font-family: var(--font-pixel); font-size: 3rem; opacity: 0.15; position: absolute; top: 15px; }
+.flip-card__title { font-family: var(--font-serif); font-size: 1.3rem; z-index: 2; font-weight: 700;}
+
+.flip-card__back { transform: rotateY(180deg); position: relative; }
+.flip-card__img { width: 100%; height: 100%; object-fit: cover; }
+.flip-card__overlay {
+  position: absolute; bottom: 0; left: 0; width: 100%;
+  background: rgba(122, 31, 61, 0.9); color: white; padding: 15px;
+  font-family: var(--font-sans); font-size: 0.95rem; text-align: center;
+}
+
+/* PESTAÑA C: AVENTURA (7 Fotos) */
+.gallery {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;
+}
+.polaroid {
+  background-color: var(--color-white); padding: 15px 15px 60px 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15); width: calc(100% - 20px); max-width: 320px;
+  border-radius: 4px; position: relative; transition: transform 0.3s;
+}
+.polaroid:nth-child(even) { transform: rotate(3deg); }
+.polaroid:nth-child(odd) { transform: rotate(-3deg); }
+.polaroid:hover { transform: scale(1.05) rotate(0deg); z-index: 10; }
+.polaroid img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+.polaroid figcaption {
+  font-family: var(--font-cursive); font-size: 2.2rem; color: var(--color-maroon);
+  position: absolute; bottom: 10px; left: 0; width: 100%; text-align: center;
+}
+
+/* PESTAÑA D: SORPRESA */
+.surprise { display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 30px; }
+
+.surprise__image-container {
+  width: 250px; height: 250px; border-radius: 50%; overflow: hidden;
+  border: 8px solid var(--color-pink); box-shadow: 0 10px 30px rgba(255, 75, 114, 0.4);
+  margin-bottom: 30px;
+}
+.surprise__img { width: 100%; height: 100%; object-fit: cover; }
+
+.surprise__question {
+  font-family: var(--font-sans); font-weight: 900; color: var(--color-maroon);
+  font-size: 2rem; line-height: 1.4; max-width: 800px;
+}
+
+.surprise__result {
+  margin-top: 40px; font-size: 1.5rem; font-family: var(--font-sans); font-weight: 700;
+  color: var(--color-maroon); opacity: 0; transform: scale(0.8);
+  transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  background: var(--color-white); padding: 25px; border-radius: 15px;
+  border: 3px dashed var(--color-pink);
+}
+.surprise__result--visible { opacity: 1; transform: scale(1); }
+
+/* Animación Lluvia Extrema JS */
+.falling-element {
+  position: fixed; top: -10vh; font-size: 2.5rem; z-index: 9999;
+  pointer-events: none; animation: fall linear forwards;
+}
+@keyframes fall {
+  0% { transform: translateY(-10vh) rotate(0deg) scale(1); }
+  100% { transform: translateY(110vh) rotate(360deg) scale(1.5); }
+}

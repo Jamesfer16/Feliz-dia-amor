@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz 1 de Agosto, Mi Amor</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href=img src=1.jpeg>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PANTALLA DE INICIO -->
+  <main id="welcome-screen" class="welcome-screen">
+    <div class="welcome-screen__content">
+      <h1 class="welcome-screen__title">FELIZ DIA<br>DE LA NOVIA</h1>
+      
+      <!-- Contenedor del Corazón de Rompecabezas -->
+      <div class="puzzle-heart">
+        <!-- Pieza 1 (Arriba Izquierda) -->
+        <div class="puzzle-piece puzzle-piece--1">
+          <img src="1.jpeg" alt="Nuestras sombras de la mano">
+        </div>
+        <!-- Pieza 2 (Arriba Derecha) -->
+        <div class="puzzle-piece puzzle-piece--2">
+          <img src="2.png" alt="Tú con el regalo">
+        </div>
+        <!-- Pieza 3 (Abajo) -->
+        <div class="puzzle-piece puzzle-piece--3">
+          <img src="xs.png" alt="Corona de mi princesa">
+        </div>
+      </div>
+      
+      <div class="welcome-screen__message">
+        <p>FELIZ 1 DE AGOSTO MI AMOR, <br> FELIZ DÍA A LA MEJOR NOVIA DEL MUNDO ❤️</p>
+      </div>
+      
+      <button id="btn-enter" class="btn btn--primary">ENTRAR 🦖</button>
+    </div>
+  </main>
+
+  <!-- PANTALLA PRINCIPAL (Oculta por defecto) -->
+  <div id="main-screen" class="main-screen hidden">
+    
+    <!-- Navegación Sticky -->
+    <nav class="nav-tabs">
+      <ul class="nav-tabs__list">
+        <li class="nav-tabs__item active" data-target="tab-mensajes">MENSAJES</li>
+        <li class="nav-tabs__item" data-target="tab-razones">RAZONES</li>
+        <li class="nav-tabs__item" data-target="tab-galeria">AVENTURA</li>
+        <li class="nav-tabs__item" data-target="tab-sorpresa">SORPRESA</li>
+      </ul>
+    </nav>
+
+    <div class="main-screen__container">
+      
+      <!-- PESTAÑA A: MENSAJES -->
+      <section id="tab-mensajes" class="tab-content active">
+        <h2 class="tab-content__title">Cosas que quiero decirte hoy</h2>
+        <div class="messages">
+          <div class="card card--white">
+            <p>Mi amor, desde que llegaste a mi vida todo tiene un brillo diferente. No necesito que sea 1 de agosto para saber lo afortunado que soy, pero me encanta tener esta excusa para recordarte que eres lo mejor que me ha pasado. Eres mi paz y mi caos favorito.</p>
+          </div>
+          <div class="card card--maroon">
+            <p>Me enamoro de ti cada día un poco más. Amo tus manías, tu forma de mirarme, la manera en que te ríes de mis tonterías y cómo me haces sentir invencible cuando estoy a tu lado. Gracias por elegirme, por cuidarme y por ser mi equipo.</p>
+          </div>
+          <div class="card card--white">
+            <p>Quiero todos los "Días de la novia" de esta vida y de la siguiente contigo. Prometo seguir cuidando tu corazón, hacerte reír hasta que te duela la barriga y mirarte siempre como si fueras pura magia. Te amo muchísimo.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PESTAÑA B: RAZONES -->
+      <section id="tab-razones" class="tab-content hidden">
+        <h2 class="tab-content__title">Razones por las que eres la mejor novia</h2>
+        <p class="tab-content__subtitle">TOCA CADA TARJETA PARA VER NUESTRAS FOTOS</p>
+        
+        <div class="reasons-grid">
+          <!-- Tarjeta 1 -->
+          <div class="flip-card">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <span class="flip-card__number">01</span>
+                <h3 class="flip-card__title">Tu sonrisa que ilumina todo</h3>
+              </div>
+              <div class="flip-card__back">
+                <img src="junt.png" alt="Foto razón 1" class="flip-card__img">
+                <div class="flip-card__overlay">
+                  <p>Eres mi lugar seguro. Lo primero que deseo al abrir los ojos y el último pensamiento antes de dormir. Cada día encuentro una nueva razón para hacerte feliz, porque tu sonrisa se convirtió en mi felicidad.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 2 -->
+          <div class="flip-card">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <span class="flip-card__number">02</span>
+                <h3 class="flip-card__title">Tu forma única de amarme</h3>
+              </div>
+              <div class="flip-card__back">
+                <img src="spiderman.png" alt="Foto razón 2" class="flip-card__img">
+                <div class="flip-card__overlay">
+                  <p>Gracias por quererme tal como soy, incluso con mis errores, mis bromas y mis días difíciles. Tu amor me hace sentir suficiente y me recuerda cada día la enorme suerte que tengo de compartir mi vida contigo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 3 -->
+          <div class="flip-card">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <span class="flip-card__number">03</span>
+                <h3 class="flip-card__title">Tu risa contagiosa</h3>
+              </div>
+              <div class="flip-card__back">
+                <img src="juntosojo.png" alt="Foto razón 3" class="flip-card__img">
+                <div class="flip-card__overlay">
+                  <p>Tu risa tiene el poder de alegrar hasta mis días más grises. Es el sonido que más amo en este mundo, porque en ella encuentro paz, esperanza y la certeza de que todo vale la pena si estoy contigo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 4 -->
+          <div class="flip-card">
+            <div class="flip-card__inner">
+              <div class="flip-card__front">
+                <span class="flip-card__number">04</span>
+                <h3 class="flip-card__title">Nuestro "Para Siempre"</h3>
+              </div>
+              <div class="flip-card__back">
+                <img src="sombrita.png" alt="Foto razón 4" class="flip-card__img">
+                <div class="flip-card__overlay">
+                  <p>Cuando pienso en el futuro, siempre apareces tú. No sueño con una vida perfecta; sueño con una vida a tu lado, caminando de tu mano, apoyándonos en todo y construyendo juntos cada uno de nuestros recuerdos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PESTAÑA C: AVENTURA (7 RECUADROS) -->
+      <section id="tab-galeria" class="tab-content hidden">
+        <h2 class="tab-content__title">Nuestra Gran Aventura</h2>
+        
+        <div class="gallery">
+          <figure class="polaroid"><img src="inicio.png" alt="Aventura 1"><figcaption>El inicio de todo</figcaption></figure>
+          <figure class="polaroid"><img src="tu y yo.png" alt="Aventura 2"><figcaption>Tú y yo 🦖</figcaption></figure>
+          <figure class="polaroid"><img img src="citam.png" alt="Aventura 3"><figcaption>Citas perfectas</figcaption></figure>
+          <figure class="polaroid"><img src="locura.png" alt="Aventura 4"><figcaption>Locuras juntos</figcaption></figure>
+          <figure class="polaroid"><img src="juntosojo.png" alt="Aventura 5"><figcaption>Mi lugar seguro</figcaption></figure>
+          <figure class="polaroid"><img src="dino.png" alt="Aventura 6"><figcaption>Conquistando el mundo</figcaption></figure>
+          <figure class="polaroid"><img src="niños.png" alt="Aventura 7"><figcaption>Para toda la vida ❤️</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- PESTAÑA D: SORPRESA -->
+      <section id="tab-sorpresa" class="tab-content hidden">
+        <div class="surprise">
+          <!-- Imagen Principal de la Sorpresa -->
+          <div class="surprise__image-container">
+             <img src="ella.png" alt="Nuestra foto favorita" class="surprise__img">
+          </div>
+
+          <h2 class="surprise__question">
+            Y la pregunta más importante, preciosa... <br><br>
+            ¿Estás lista para seguir aguantando a este loquito perdidamente enamorado de ti un año más? 🦖💖
+          </h2>
+          
+          <button id="btn-surprise" class="btn btn--giant">¡OBVIO QUE SÍ! 🦖</button>
+          
+          <p id="surprise-result" class="surprise__result">
+            ¡SIUUU! 🎉 Entonces es oficial mi amor . <br>
+            Prepárate para otro año lleno de amor, besos y experiencias. <br>
+            ¡FELIZ DÍA DE LA NOVIA, MI AMOR! ❤️
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
